@@ -1,0 +1,39 @@
+{
+  "name": "intelligent-content-orchestrator",
+  "version": "1.0.0",
+  "description": "AI-driven full-link content orchestration engine with intent recognition, skill chain orchestration, and multi-agent execution.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "start": "node dist/index.js",
+    "example:basic": "ts-node examples/basic-usage.ts",
+    "example:paper": "ts-node examples/paper-to-podcast.ts",
+    "test": "jest --passWithNoTests",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "content-orchestration",
+    "ai",
+    "intent-recognition",
+    "multi-agent",
+    "content-creation"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "uuid": "^9.0.1",
+    "p-limit": "^5.0.0",
+    "p-queue": "^8.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/uuid": "^9.0.7",
+    "typescript": "^5.3.0",
+    "ts-node": "^10.9.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.0",
+    "@types/jest": "^29.5.0"
+  }
+}
